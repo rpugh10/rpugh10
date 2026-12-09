@@ -4,7 +4,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rpugh10&label=Profile%20views&color=0e75b6&style=flat" alt="rpugh10" /> </p>
 
 
-- 🔭 I’m currently working on a [QA Agent](https://github.com/rpugh10/QA_Agent)
+- 🔭 I’m currently working on [Joiser Wood products website/mobile app](https://github.com/rpugh10/QA_Agent)
 
 - 🌱 I’m currently learning **React, AWS, CI/CD, Bootstrap, and Angular.**
 
